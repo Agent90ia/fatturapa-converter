@@ -35,7 +35,7 @@ La cartella [`mcp/`](mcp/) contiene un server MCP che legge fatture XML/P7M/ZIP 
 
 ## Dopo la conversione: unire e deduplicare in blocco, via API
 
-Se dopo aver convertito le fatture hai molti CSV/Excel da unire o ripulire dai duplicati, o immagini da convertire in blocco (WebP, AVIF, JPEG, PNG), puoi usare due Actor su Apify (gli Actor girano sui server di Apify; da API o da pianificazione): [Dataset Merge, Dedupe & Transform](https://apify.com/rinveta/dataset-merge-dedupe) e [Image Compressor & Converter](https://apify.com/rinveta/image-converter). Sono prodotti Rinveta, gli stessi autori di questo repository; per un file singolo restano gratuiti gli strumenti nel browser su [rinveta.com](https://rinveta.com/remove-duplicates-csv-excel/).
+Se dopo aver convertito le fatture hai molti CSV/Excel da unire o ripulire dai duplicati, o immagini da convertire in blocco (WebP, AVIF, JPEG, PNG), o ancora molti PDF di cui estrarre il testo per pagina (anche in Markdown e a blocchi per pipeline di ricerca/IA, senza OCR), puoi usare tre Actor su Apify (gli Actor girano sui server di Apify; da API o da pianificazione): [Dataset Merge, Dedupe & Transform](https://apify.com/rinveta/dataset-merge-dedupe), [Image Compressor & Converter](https://apify.com/rinveta/image-converter) e [PDF to Text & Markdown for RAG](https://apify.com/rinveta/pdf-to-markdown). Sono prodotti Rinveta, gli stessi autori di questo repository; per un file singolo restano gratuiti gli strumenti nel browser su [rinveta.com](https://rinveta.com/remove-duplicates-csv-excel/).
 
 ## Test
 ```bash
